@@ -1,0 +1,4 @@
+{"event_id":"B","ts_source":"2025-01-01T12:01:00Z","ts_ingested":"2025-01-01T12:03:00Z","event_type":"trade","venue_id":"demo","venue_type":"cex","instrument_id":"demo:TEST","price":1,"size":3}
+{"event_id":"A","ts_source":"2025-01-01T12:00:00Z","ts_ingested":"2025-01-01T12:03:01Z","event_type":"trade","venue_id":"demo","venue_type":"cex","instrument_id":"demo:TEST","price":1,"size":2}
+{"event_id":"B","ts_source":"2025-01-01T12:01:00Z","ts_ingested":"2025-01-01T12:03:02Z","event_type":"trade","venue_id":"demo","venue_type":"cex","instrument_id":"demo:TEST","price":1,"size":4}
+{"event_id":"C","ts_source":"2025-01-01T12:02:00Z","ts_ingested":"2025-01-01T12:03:03Z","event_type":"trade","venue_id":"demo","venue_type":"cex","instrument_id":"demo:TEST","price":1,"size":5}
